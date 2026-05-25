@@ -1,0 +1,6 @@
+{
+  "name": "Panel Control Mixto",
+  "description": "Consola de administración avanzada y automatizada para gestión de Minisúper y Bar-Restaurante en Costa Rica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
